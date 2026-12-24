@@ -1,18 +1,14 @@
 # 🏎️ The Historical Evolution & Geography of Formula 1
 ### Data Visualization Portfolio
 
-**Author:** [Your Name]  
-**Course:** [Course Name/Number]  
-**Date:** [Date]
+**Author:** Tymur Maksymovych
 
 ---
 
 ## 📖 Project Overview
-This portfolio explores the 74-year history of Formula 1, analyzing how the sport has evolved from a niche European championship into a global spectacle. Through five interactive visualizations, we examine the **geographical expansion** of the circuits and the **dynastic battles** between the sport's greatest constructors.
+This portfolio explores the 74-year history of Formula 1, analyzing how the sport has evolved from a niche European championship into a global spectacle. Through five interactive visualizations, it examines the **geographical expansion** of the circuits and the **dynastic battles** between the sport's greatest constructors.
 
 The project demonstrates the "Eras of Dominance" in F1, showing how teams like Ferrari, McLaren, and Mercedes have risen and fallen over decades.
-
-**🔗 [Link to Video Presentation (YouTube/Drive)](Put_Your_Link_Here)**
 
 ---
 
@@ -31,12 +27,12 @@ The project demonstrates the "Eras of Dominance" in F1, showing how teams like F
 ### 3. 🏔️ The Eras of Dominance: Share of Wins (Stacked Area)
 * **Type:** Normalized Stacked Area Chart (Streamgraph)
 * **Question:** How has the balance of power shifted between manufacturers?
-* **Insight:** Shows the "Market Share" of wins per season. It clearly defines the specific eras of dominance (e.g., the "Williams Era" of the 90s, the "Red Bull Era" of today).
+* **Insight:** Shows the share of wins per season, highlighting distinct eras of dominance (e.g., Williams in the 90s, Mercedes in the hybrid era, Red Bull in recent seasons).
 
 ### 4. 🏆 All-Time Constructor Leaderboard (Bar Chart)
 * **Type:** Horizontal Bar Chart
 * **Question:** Who are the giants of the sport?
-* **Insight:** A clean ranking of the Top 15 teams by total Grand Prix victories.
+* **Insight:** Ranking of the Top 15 teams by total Grand Prix victories.
 
 ### 5. 🏛️ The Temples of Speed: Top Host Countries (Bar Chart)
 * **Type:** Bar Chart
@@ -47,33 +43,16 @@ The project demonstrates the "Eras of Dominance" in F1, showing how teams like F
 
 ## 🛠️ Tools & Technologies
 * **Language:** Python 3.9+
-* **Libraries:**
-    * `pandas` (Data Manipulation & Cleaning)
-    * `geopandas` (extends the datatypes used by pandas to allow spatial operations on geometric types)
-    * `altair` (Declarative Statistical Visualization)
-    * `matplotlib` (plotting and data visualization library)
+* **Libraries:** `pandas`, `geopandas`, `altair`, `matplotlib`
 
 ---
 
 ## 📂 Repository Structure
 
 ```text
-├── data/                 # Raw CSV datasets
-│   ├── circuits.csv
-│   ├── constructor_results.csv
-│   ├── cinstructor_standings.csv
-│   ├── costructors.csv
-│   ├── driver_standings.csv
-│   ├── drivers.csv
-│   ├── lap_times.csv
-│   ├── pit_stops.csv
-│   ├── qualifying.csv
-│   ├── races.csv
-|   ├── results.csv
-│   ├── seasons.csv
-│   ├── sprint_results.csv
-│   └── status.csv
-|   
-├── main.ipynb           # Jupyter Notebooks containing the Python code
-├── requirements.txt     # all necessary libraries with versions
-└── README.md            # Project Documentation
+├── data/                 # Formula 1 CSV datasets
+├── main.ipynb            # Analysis and visualization notebook
+├── index.html            # Rendered interactive portfolio page
+├── requirements.txt      # Python dependencies
+└── README.md             # Project documentation
+```
